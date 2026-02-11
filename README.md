@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently Studying At the University Of Westminster (IIT))<br><br>🌱 I’m currently learning React JS, MongoDB<br><br>👨‍💻 All of my projects are available at https://visalmv.online/<br><br>📫 How to reach me visalmunasinghe@gmail.com
+🔭 I’m currently Studying At the University Of Westminster (IIT) as a final year student<br><br>📫 How to reach me visalmunasinghe@gmail.com
 
 
 ## 🌐 Socials:
