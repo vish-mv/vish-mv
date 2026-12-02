@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="740" height="268" viewBox="0 0 740 268" role="img" aria-labelledby="title description">
-  <title id="title">Visal Vitharana · AI agents and agent management</title>
+  <title id="title">Visal Vitharana</title>
   <desc id="description">Signals travel around three connected nodes labeled Plan, Act, and Observe.</desc>
 
   <defs>
@@ -26,7 +26,7 @@
   </defs>
 
   <style>
-    .name { font: 700 56px system-ui, sans-serif; letter-spacing: -2.8px; }
+    .name { font: 700 50px system-ui, sans-serif; letter-spacing: -2.4px; }
     .mono { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
     .signal { stroke-dasharray: 28 392; stroke-dashoffset: 0; }
     @media (prefers-reduced-motion: no-preference) {
@@ -49,13 +49,12 @@
     <circle cx="653" cy="229" r="2.5" fill="#A6A2FF"/>
   </g>
 
-  <g transform="translate(34 42)">
+  <g transform="translate(34 73)">
     <path d="M 0,2 L 5,7 L 0,12" stroke="#77E7D2" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
     <text class="mono" x="15" y="12" fill="#A7B8DA" font-size="14">@vish-mv</text>
     <rect class="cursor" x="87" y="0" width="7" height="14" rx="1" fill="#77E7D2"/>
-    <text class="name" x="0" y="78" fill="#F3F7FF">Visal</text>
-    <text class="name" x="0" y="134" fill="#F3F7FF">Vitharana</text>
-    <text class="mono" x="2" y="181" fill="#8DEDDD" font-size="16">AI agents / Agent management</text>
+    <text class="name" x="0" y="68" fill="#F3F7FF">Visal</text>
+    <text class="name" x="0" y="120" fill="#F3F7FF">Vitharana</text>
   </g>
 
   <g fill="none">

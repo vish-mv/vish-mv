@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./agent-loop.svg" width="740" alt="Visal Vitharana (@vish-mv) · AI agents and agent management. Animated signals travel between Plan, Act, and Observe.">
+  <img src="./agent-loop.svg" width="740" alt="Visal Vitharana (@vish-mv). Animated signals travel between Plan, Act, and Observe.">
 </p>
 
 <p align="center">
