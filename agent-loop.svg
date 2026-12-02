@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="268" viewBox="0 0 740 268" role="img" aria-labelledby="title description">
+  <title id="title">Visal Vitharana · AI agents and agent management</title>
+  <desc id="description">Signals travel around three connected nodes labeled Plan, Act, and Observe.</desc>
+
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0B101C"/>
+      <stop offset="1" stop-color="#11182C"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#313575" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#171D37" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="signal" gradientUnits="userSpaceOnUse" x1="500" y1="55" x2="665" y2="205">
+      <stop stop-color="#77E7D2"/>
+      <stop offset="1" stop-color="#A6A2FF"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r=".9" fill="#A7BBFF" opacity=".22"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="738" height="266" rx="13"/>
+    </clipPath>
+    <path id="loop" d="M 569,64 L 626,172 H 512 Z" pathLength="420"/>
+    <path id="branches" d="M 569,139 V 64 M 569,139 L 626,172 M 569,139 L 512,172"/>
+  </defs>
+
+  <style>
+    .name { font: 700 56px system-ui, sans-serif; letter-spacing: -2.8px; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .signal { stroke-dasharray: 28 392; stroke-dashoffset: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .signal { animation: orbit 5s linear infinite; }
+      .pulse { animation: breathe 2.5s ease-in-out infinite; }
+      .cursor { animation: blink 1.6s step-end infinite; }
+    }
+    @keyframes orbit { to { stroke-dashoffset: -420; } }
+    @keyframes breathe { 50% { opacity: .24; } }
+    @keyframes blink { 50% { opacity: .22; } }
+  </style>
+
+  <rect x=".5" y=".5" width="739" height="267" rx="14" fill="url(#background)" stroke="#27344F"/>
+  <g clip-path="url(#frame)">
+    <ellipse cx="575" cy="137" rx="202" ry="152" fill="url(#glow)"/>
+    <rect x="411" width="329" height="268" fill="url(#dotGrid)"/>
+    <path d="M 411,0 V 268" stroke="#39486A" opacity=".72"/>
+    <path d="M 411,25 L 425,25 L 433,33 H 470 M 740,217 H 686 L 674,229 H 653" fill="none" stroke="#495A85"/>
+    <circle cx="470" cy="33" r="2.5" fill="#77E7D2"/>
+    <circle cx="653" cy="229" r="2.5" fill="#A6A2FF"/>
+  </g>
+
+  <g transform="translate(34 42)">
+    <path d="M 0,2 L 5,7 L 0,12" stroke="#77E7D2" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="mono" x="15" y="12" fill="#A7B8DA" font-size="14">@vish-mv</text>
+    <rect class="cursor" x="87" y="0" width="7" height="14" rx="1" fill="#77E7D2"/>
+    <text class="name" x="0" y="78" fill="#F3F7FF">Visal</text>
+    <text class="name" x="0" y="134" fill="#F3F7FF">Vitharana</text>
+    <text class="mono" x="2" y="181" fill="#8DEDDD" font-size="16">AI agents / Agent management</text>
+  </g>
+
+  <g fill="none">
+    <circle cx="569" cy="139" r="96" stroke="#6879AA" stroke-opacity=".36" stroke-dasharray="2 6"/>
+    <circle cx="569" cy="139" r="77" stroke="#54678F" stroke-opacity=".24"/>
+    <use href="#branches" stroke="#54678F" stroke-dasharray="3 4"/>
+    <use href="#loop" stroke="#596DA2" stroke-width="1.5" stroke-linejoin="round"/>
+    <use class="signal" href="#loop" stroke="url(#signal)" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+
+  <g stroke-width="1.5">
+    <circle cx="569" cy="64" r="7" fill="#142638" stroke="#77E7D2"/>
+    <circle cx="626" cy="172" r="7" fill="#222848" stroke="#B3ACFF"/>
+    <circle cx="512" cy="172" r="7" fill="#142638" stroke="#77E7D2"/>
+    <circle class="pulse" cx="569" cy="139" r="29" fill="#77E7D2" fill-opacity=".1" stroke="#77E7D2" stroke-opacity=".52"/>
+    <circle cx="569" cy="139" r="20" fill="#111A30" stroke="#77E7D2"/>
+    <path d="M 569,128 L 572,136 L 580,139 L 572,142 L 569,150 L 566,142 L 558,139 L 566,136 Z" fill="#A3FFED"/>
+  </g>
+
+  <g class="mono" fill="#C9D5F0" font-size="13" text-anchor="middle">
+    <text x="569" y="45">Plan</text>
+    <text x="652" y="193">Act</text>
+    <text x="478" y="193">Observe</text>
+  </g>
+</svg>
